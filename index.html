@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dorf Wangerland - Interactief</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page-wrapper">
+    <div class="container">
+        <header>
+            <div class="logo-container">
+                <h1 class="logo-text">Dorf <span>Wangerland</span></h1>
+            </div>
+            <div class="header-right">
+                <div class="login-box" id="loginStatus">
+                    Sie sind noch nicht eingeloggt. <br>
+                    <a href="#" onclick="handleLogin()">Login</a> > <a href="#">Anmelden</a> >
+                </div>
+            </div>
+        </header>
+
+        <nav class="main-nav">
+            <ul id="topNav">
+                <li class="active"><a href="#">Home</a></li>
+                <li><a href="#">Dorf Wangerland</a></li>
+                <li><a href="#">Arrangements</a></li>
+                <li><a href="#">Aussengäste</a></li>
+                <li><a href="#">Spielstadt</a></li>
+            </ul>
+            <a href="#" class="btn-online-reservieren" onclick="openBooking()">Online Reservieren <span>></span></a>
+        </nav>
+
+        <section class="hero-grid">
+            <aside class="sidebar-left" id="sideMenu">
+                <div class="side-item active" data-content="hotel"><span>🏨</span> hotel</div>
+                <div class="side-item" data-content="restaurant"><span>🍴</span> restaurant</div>
+                <div class="side-item" data-content="freizeit"><span>🍹</span> freizeit</div>
+                <div class="side-item" data-content="spielstadt"><span>🎢</span> spielstadt</div>
+            </aside>
+            
+            <main class="main-image" id="heroImage">
+                </main>
+
+            <div class="welcome-box" id="welcomeText">
+                <h2 id="heroTitle">Willkommen in Dorf Wangerland</h2>
+                <p id="heroDesc">Kies een optie links om meer te ontdekken over onze faciliteiten.</p>
+                <button class="btn-green" onclick="alert('Video start...')">Video von der Hotelanlage ></button>
+            </div>
+        </section>
+
+        <section class="booking-footer">
+            <div class="search-box">
+                <h3>Suchen & Buchen</h3>
+                <div class="inputs">
+                    <label>Aankomst: <input type="date" id="checkin"></label>
+                    <label>Vertrek: <input type="date" id="checkout"></label>
+                    <button onclick="calculateStay()">Bereken Prijs</button>
+                </div>
+                <p id="bookingResult"></p>
+            </div>
+        </section>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
